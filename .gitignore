@@ -26,6 +26,11 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 
 # Logs
 logs
@@ -34,4 +39,36 @@ logs
 # Testing
 coverage/
 .nyc_output
+
+# Frontend specific
+frontend/dist/
+frontend/build/
+frontend/node_modules/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Cache
+.cache/
+.temp/
+.tmp/
+.eslintcache
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
 
